@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.03",
-    "url":  "https://github.com/CompadrITTO/sismic-releases/releases/download/SISMIC_2.1.03/Sismic-2.1.03.zip",
-    "sha256":  "43348964CACDA0F8AF579A3940E08BC954B4392FE6E9079E4CDBAED6B73E8B4A",
+    "version":  "2.1.04",
+    "url":  "https://github.com/CompadrITTO/sismic-releases/releases/download/SISMIC_2.1.04/Sismic-2.1.04.zip",
+    "sha256":  "43FC8CD1BAB831A4687AE3FFB7B3FD170A99F98E24999DF9213E92F2AA74757E",
     "obligatoria":  false,
     "notas":  "Registro de Corte"
 }
